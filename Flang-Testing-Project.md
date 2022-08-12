@@ -14,13 +14,12 @@ This LLVM-Project fork serves as our staging ground for new semantics tests, whi
 
 Workflow
 --------
-[caffeine-stack.pdf](https://github.com/BerkeleyLab/flang-testing-project/files/9329785/caffeine-stack.pdf)
-
 
 
 Status
 ------
 
+![caffeine-stack](https://user-images.githubusercontent.com/13108868/184442920-ffb3cbbb-c5eb-4f7b-bf3f-176fbe115f96.png)
 
 [LLVM-Project]: https://github.com/llvm/llvm-project
 [Caffeine]: https://go.lbl.gov/caffeine
