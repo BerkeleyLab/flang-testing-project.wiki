@@ -19,7 +19,7 @@ This LLVM-Project fork serves as our staging ground for new semantics tests, whi
 Workflow
 --------
 
-![flowchart](https://user-images.githubusercontent.com/13108868/184443427-f89b0341-063b-44fe-94bc-c915b34dc167.png)
+[[https://user-images.githubusercontent.com/13108868/184443427-f89b0341-063b-44fe-94bc-c915b34dc167.png|width=400px]]
 
 
 Status
@@ -33,7 +33,7 @@ We are tracking our progress in the following GitHub Projects:
 Software Stack
 --------------
 
-![caffeine-stack](https://user-images.githubusercontent.com/13108868/184442920-ffb3cbbb-c5eb-4f7b-bf3f-176fbe115f96.png)
+[[https://user-images.githubusercontent.com/13108868/184442920-ffb3cbbb-c5eb-4f7b-bf3f-176fbe115f96.png|width=400px]]
 
 [LLVM-Project]: https://github.com/llvm/llvm-project
 [Caffeine]: https://go.lbl.gov/caffeine
