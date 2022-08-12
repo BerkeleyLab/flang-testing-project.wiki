@@ -30,6 +30,9 @@ We are tracking our progress in the following GitHub Projects:
 3. [Semantic tests for features used by Caffeine](https://github.com/BerkeleyLab/flang-testing-project/projects/3)
 4. [Implement runtime support for Fortran 2018 parallel features](https://github.com/orgs/BerkeleyLab/projects/1/views/1)
 
+Software Stack
+--------------
+
 ![caffeine-stack](https://user-images.githubusercontent.com/13108868/184442920-ffb3cbbb-c5eb-4f7b-bf3f-176fbe115f96.png)
 
 [LLVM-Project]: https://github.com/llvm/llvm-project
