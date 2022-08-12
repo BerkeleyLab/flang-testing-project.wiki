@@ -8,7 +8,7 @@ Activities
 ----------
 1. We are developing what we believe are the first exhaustive, open-source tests for the static semantics of Fortran
 2018 parallel features.
-2. . A related effort involves writing runtime tests for parallel 2018 features and supporting those tests by developing a new parallel runtime library: the CoArray Fortran Framework of Efficient Interfaces to Network Environments ([Caffeine]).
+2. A related effort involves writing runtime tests for parallel 2018 features and supporting those tests by developing a new parallel runtime library: the CoArray Fortran Framework of Efficient Interfaces to Network Environments ([Caffeine]).
 
 This LLVM-Project fork serves as our staging ground for new semantics tests, which ultimately get reviewed on the [LLVM Phabricator] site and then pushed to the main branch of the upstream LLVM-Project repository if approved on LLVM Fabricator.
 
