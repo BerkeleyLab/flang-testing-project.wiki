@@ -19,6 +19,8 @@ This LLVM-Project fork serves as our staging ground for new semantics tests, whi
 Workflow
 --------
 
+![flowchart](https://user-images.githubusercontent.com/13108868/184443427-f89b0341-063b-44fe-94bc-c915b34dc167.png)
+
 
 Status
 ------
