@@ -12,7 +12,14 @@ Activities
 
 This LLVM-Project fork serves as our staging ground for new semantics tests, which ultimately get reviewed on the [LLVM Phabricator] site and then pushed to the main branch of the upstream LLVM-Project repository if approved on LLVM Fabricator.
 
+Workflow
+--------
+[caffeine-stack.pdf](https://github.com/BerkeleyLab/flang-testing-project/files/9329785/caffeine-stack.pdf)
+
+
+
 Status
+------
 
 
 [LLVM-Project]: https://github.com/llvm/llvm-project
