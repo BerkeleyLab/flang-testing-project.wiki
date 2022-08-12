@@ -25,7 +25,7 @@ Workflow
 Status
 ------
 We are tracking our progress in the following GitHub Projects:
-1. [Semantics Tests for Parallel Features](https://github.com/BerkeleyLab/flang-testing-project/projects/1)
+1. [Semantics tests for parallel features](https://github.com/BerkeleyLab/flang-testing-project/projects/1)
 2. [Semantic analysis in frontend](https://github.com/BerkeleyLab/flang-testing-project/projects/2)
 3. [Tests supporting Caffeine](https://github.com/BerkeleyLab/flang-testing-project/projects/3)
 
