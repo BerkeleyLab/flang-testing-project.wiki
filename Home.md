@@ -24,11 +24,12 @@ Workflow
 
 Status
 ------
-We are tracking our progress in the following GitHub Projects:
+We are tracking our progress in the following GitHub pages:
 1. [Semantics tests for parallel features](https://github.com/BerkeleyLab/flang-testing-project/projects/1)
 2. [Semantic analysis in frontend](https://github.com/BerkeleyLab/flang-testing-project/projects/2)
 3. [Semantic tests for features used by Caffeine](https://github.com/BerkeleyLab/flang-testing-project/projects/3)
-4. [Implement runtime support for Fortran 2018 parallel features](https://github.com/orgs/BerkeleyLab/projects/1/views/1)
+4. [Runtime tests support for Fortran 2018 parallel features](https://github.com/BerkeleyLab/caffeine/tree/main/test)
+5. [Runtime tests for type finalization](https://github.com/BerkeleyLab/llvm-test-suite/tree/fortran-type-finalization/Fortran/UnitTests/finalization)
 
 Software Stack
 --------------
