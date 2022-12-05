@@ -11,7 +11,7 @@ Helpful References
 
 [Guidelines for creating design documents](https://github.com/llvm/llvm-project/blob/main/flang/docs/DesignGuideline.md)
 
-After the above guidelines for creating design documents was established, here are some examples of design documents or design document review processes:
+After the above guidelines for creating design documents were established, here are some examples of design documents or design document review processes:
 
 [Example of review process for a design document](https://reviews.llvm.org/D134285)
 
