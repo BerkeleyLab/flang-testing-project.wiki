@@ -17,6 +17,10 @@ After the above guidelines for creating design documents was established, here a
 
 [Example of a simple design doc](https://github.com/llvm/llvm-project/blob/main/flang/docs/AliasingAnalysisFIR.md) and the [review process for the code that implements this design](https://reviews.llvm.org/D136889).
 
+[MLIR Documentation: Creating a Dialect](https://mlir.llvm.org/docs/Tutorials/CreatingADialect/)
+
+[MLIR Tutorial: Building a Compiler with MLIR](https://llvm.org/devmtg/2019-04/slides/Tutorial-AminiVasilacheZinenko-MLIR.pdf)
+
 ### Videos
 
 [How to lower a Fortran intrinsic in LLVM/Flang](https://www.youtube.com/watch?v=Np7Fy2F71lU)
