@@ -46,3 +46,14 @@ MLIR Tutorials:
 [2022 LLVM Performance Workshop at CGO - A walk through Flang OpenMP lowering: From FIR to LLVMIR](https://www.youtube.com/watch?v=rp-N-8_hktk)
 
 [2022 EuroLLVM Developers’ Meeting: “How to write a new compiler driver? The LLVM Flang perspective.”](https://www.youtube.com/watch?v=OvTiKWfhaho)
+
+List of sections of Fortran standard that discuss relevant topics
+-----------
+11.6.1 (Fortran 2018) Image control statements (Fortran 2023 11.7.1)
+
+18.3.5 (Fortran 2018)
+```
+1 A Fortran variable that is a named array is interoperable if and only if its type and type parameters are interoperable, it is not a coarray, it is of explicit shape or assumed size, and if it is of type character its length is not assumed or declared by an expression that is not a constant expression.
+```
+
+7.5.6.3 (Fortran 2018) When finalization occurs
