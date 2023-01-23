@@ -57,3 +57,5 @@ List of sections of Fortran standard that discuss relevant topics
 ```
 
 7.5.6.3 (Fortran 2018) When finalization occurs
+
+C.11.1.1 (Fortran 2018) Relaxed memory model
