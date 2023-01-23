@@ -49,7 +49,7 @@ MLIR Tutorials:
 
 List of sections of Fortran standard that discuss relevant topics
 -----------
-`11.6.1` (Fortran 2018) Image control statements (Fortran 2023 11.7.1)
+`11.6.1` (Fortran 2018) Image control statements (Fortran 2023 `11.7.1`)
 
 `18.3.5` (Fortran 2018)
 ```
