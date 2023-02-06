@@ -47,6 +47,14 @@ MLIR Tutorials:
 
 [2022 EuroLLVM Developers’ Meeting: “How to write a new compiler driver? The LLVM Flang perspective.”](https://www.youtube.com/watch?v=OvTiKWfhaho)
 
+### Flang Status and Test Documents
+
+* [f18 project NCAR Kernels testing](https://github.com/flang-compiler/f18-llvm-project/issues/1456)
+* [NCAR Climate/Weather Kernels](https://github.com/NCAR/kernelOptimization)
+* [Gary Klimowicz Fortran examples](https://github.com/gklimowicz/fortran-examples)
+* [F18 "not yet implemented" spreadsheet](https://docs.google.com/spreadsheets/d/1yXo4A8fnvlsnOSPjuPkeRacu-85lxXBigL-3IIU68wY/edit#gid=0)
+* [LLVM Project Boards](https://github.com/orgs/llvm/projects?query=is%3Aopen)
+
 List of sections of Fortran standard that discuss relevant topics
 -----------
 `11.6.1` (Fortran 2018) Image control statements (Fortran 2023 `11.7.1`)
