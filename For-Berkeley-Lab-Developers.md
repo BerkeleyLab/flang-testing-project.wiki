@@ -17,6 +17,8 @@ After the above guidelines for creating design documents were established, here 
 
 [Example of a simple design doc](https://github.com/llvm/llvm-project/blob/main/flang/docs/AliasingAnalysisFIR.md) and the [review process for the code that implements this design](https://reviews.llvm.org/D136889).
 
+[Draft for Coarray Fortran Runtime Design Doc](https://github.com/BerkeleyLab/flang-testing-project/blob/caffeine-design-doc/flang/docs/CoarrayFortranRuntime.md)
+
 MLIR Tutorials:
 
 [MLIR Documentation: Creating a Dialect](https://mlir.llvm.org/docs/Tutorials/CreatingADialect/)
