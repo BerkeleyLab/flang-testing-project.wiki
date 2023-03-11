@@ -31,6 +31,7 @@ We are tracking our progress in the following GitHub pages:
 3. [Semantic tests for features used by Caffeine](https://github.com/BerkeleyLab/flang-testing-project/projects/3)
 4. [Runtime tests support for Fortran 2018 parallel features](https://github.com/BerkeleyLab/caffeine/tree/main/test)
 5. [Runtime tests for type finalization](https://github.com/BerkeleyLab/llvm-test-suite/tree/fortran-type-finalization/Fortran/UnitTests/finalization)
+6. [Coarray design document](https://github.com/BerkeleyLab/flang-testing-project/blob/coarray-design-doc/flang/docs/CoarrayFortranRuntime.md)
 
 Software Stack
 --------------
