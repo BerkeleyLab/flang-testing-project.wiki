@@ -42,4 +42,4 @@ Software Stack
 [LLVM-Project]: https://github.com/llvm/llvm-project
 [Caffeine]: https://go.lbl.gov/caffeine
 [LLVM Phabricator]: https://reviews.llvm.org
-[Coarray Fortran runtime design document]: https://github.com/BerkeleyLab/flang-testing-project/blob/coarray-design-doc/flang/docs/CoarrayFortranRuntime.md
+[Coarray Fortran runtime design document]: https://github.com/BerkeleyLab/flang-testing-project/blob/parallel-runtime-library-design-doc/flang/docs/ParallelFortranRuntime.md
